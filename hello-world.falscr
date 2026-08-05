@@ -1,0 +1,4 @@
+fn main(args: immut str[]) ret int {
+  std:println("Hello, world!");
+  ret 0;
+}
