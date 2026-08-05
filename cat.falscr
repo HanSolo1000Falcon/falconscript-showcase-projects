@@ -1,0 +1,12 @@
+fn main(args: immut str[]) ret int {
+  if args:len() != 1 {
+    std:exit(1, std:format("Expected 1 argument but got {}", args:len()));
+    !/ Could also do this but mine is a cheeky one liner!
+    std:println("Expected 1 argument but got {}", args:len());
+    ret 1;
+    /!
+  }
+
+  std:print(std:read_from_file(args:at(0)));
+  ret 0;
+}
